@@ -12,3 +12,57 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+.flex{
+    display: flex;
+}
+.primary-color{
+    color: #424247;
+}
+.secondary-color{
+    color: #131318;
+}
+
+
+/* nabvar related styles */
+nav{
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+nav>div{
+    place-items: center;
+    gap: 16px;
+}
+nav>div img{
+    max-width: 50px;
+    max-height: 55px;
+}
+nav>div h1{
+    font-size: 2.25rem;
+    font-weight: 800;
+}
+nav>div span{
+    color: #FF5400;
+}
+.hamburger{
+    display: none;
+}
+nav>ul{
+    place-items: center;
+    list-style: none;
+    gap: 45px;
+}
+/* nav>ul li{
+    color: yellow;
+} */
+nav>ul li a{
+    text-decoration: none;
+    font-size: 1.125rem;
+    color: #424247;
+}
+nav>ul li span{
+    color: #FF5400;
+    font-weight: 700;
+}
