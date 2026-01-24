@@ -12,6 +12,12 @@
     padding: 0;
     box-sizing: border-box;
 }
+main>*{
+    margin: 0 auto;
+    margin-bottom: 100px;
+    width: 75%;
+    max-width: 1200px;
+}
 
 .flex{
     display: flex;
@@ -20,7 +26,25 @@
     color: #424247;
 }
 .secondary-color{
-    color: #131318;
+    color: rgba(19, 19, 24, 0.5);
+}
+.text-color{
+    color: #ffffff;
+}
+.btn{
+    padding: 14px 34px;
+    background-color: #FF5400;
+    color: #ffffff;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    display: block;
+    cursor: pointer;
+}
+
+.section-title{
+    font-size: 2.125rem;
+    font-weight: 800;
 }
 
 
@@ -65,4 +89,74 @@ nav>ul li a{
 nav>ul li span{
     color: #FF5400;
     font-weight: 700;
+}
+
+/* banner related design */
+.banner-section{
+    background-image: linear-gradient(rgba(19, 19, 24, 0.8),rgba(19, 19, 24, 0.7)), url(../assets/images/hero-banner.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 500px;
+    background-color: aqua;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.banner-section>div{
+    flex-direction: column;
+    gap: 40px;
+}
+
+.banner-section>div h1{
+    font-size: 4rem;
+    font-weight: 800;
+}
+.banner-section>div p{
+    max-width: 676px;
+    line-height: 26px;
+}
+
+.banner-section>div form{
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 16px;
+    justify-content: space-between;
+    gap: 16px;
+    border-radius: 8px;
+}
+.banner-section>div form select,
+.banner-section>div form input[type]{
+    padding: 10px;
+    width: 174px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    display: block;
+    color: rgba(19, 19, 24, 0.5);
+}
+
+/* popular section related style */
+.popular>div{
+    justify-content: space-between;
+    gap: 56px;
+}
+.popular-container{
+    flex-direction: column;
+    gap: 24px;
+}
+.list-item{
+    padding-left: 30px;
+}
+.list-item li{
+    margin-bottom: 16px;
+    line-height: 26px;
+}
+.popular>div img{
+    max-width: 540px;
+}
+.red-more{
+    max-width: 174px;
+    padding: 15px 20px;
+    font-size: 1.125rem;
+    font-weight: 800;
+    margin-top: 32px;
 }

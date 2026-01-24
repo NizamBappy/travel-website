@@ -3,6 +3,12 @@
    nav>ul li{
     display: none;
    }
+   .nav-container{
+    width: 95%;
+   }
+   nav{
+    justify-content: space-between;
+   }
    nav .hamburger{
     display: inline;
 }
