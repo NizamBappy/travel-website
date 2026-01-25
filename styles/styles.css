@@ -41,10 +41,20 @@ main>*{
     display: block;
     cursor: pointer;
 }
-
 .section-title{
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+.section-title h3{
     font-size: 2.125rem;
     font-weight: 800;
+    color: #131318;
+}
+.section-title p{
+    max-width: 640px;
+    margin:  24px auto;
+    color: rgba(19, 19, 24, 0.5);
 }
 
 
@@ -166,10 +176,10 @@ nav>ul li span{
 .destination{
     text-align: center;
 }
-.destination>div p{
+/* .destination>div p{
     max-width: 640px;
     margin:  24px auto;
-}
+} */
 
 .destination-container{
     display: grid;
@@ -213,3 +223,47 @@ nav>ul li span{
     height: 100%;
 }
 
+/* why choose section related styles */
+
+.choose-card{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-top: 48px;
+}
+
+.choose-card div:nth-child(1){
+    background-color: rgba(251, 181, 99, 0.2);
+    grid-column: span 2;
+}
+.choose-card div:nth-child(2){
+    background-color: rgba(41, 206, 246, 0.2);
+    grid-column: span 2;
+}
+.choose-card div:nth-child(3){
+    background-color: rgba(233, 68, 68, 0.2);
+    grid-column: span 4;
+    margin: 0 auto;
+}
+
+.card{
+    max-width: 575px;
+    padding: 32px;
+    border: none;
+    border-radius: 16px;
+}
+.card img{
+    max-width: 64;
+    max-height: 64;
+    margin-bottom: 32px;
+}
+.card h4{
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #131318;
+    margin-bottom: 16px;
+}
+.card p{
+    color: #5A5A5D;
+    line-height: 26px;
+}
