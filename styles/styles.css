@@ -56,6 +56,17 @@ main>*{
     margin:  24px auto;
     color: rgba(19, 19, 24, 0.5);
 }
+.title{
+    font-size: 2.5rem;
+    font-weight: 800;
+    max-width: 448px;
+}
+.read-more{
+    width: fit-content;
+    font-size: 1.125rem;
+    font-weight: 800;
+    /* margin-top: 32px; */
+}
 
 
 /* nabvar related styles */
@@ -163,12 +174,7 @@ nav>ul li span{
 .popular>div img{
     max-width: 540px;
 }
-.red-more{
-    width: fit-content;
-    font-size: 1.125rem;
-    font-weight: 800;
-    margin-top: 32px;
-}
+
 
 /* destination related styles */
 
@@ -320,7 +326,6 @@ nav>ul li span{
     border-radius: 16px;
     flex-direction: column;
     gap: 20px;
-    
 }
 .deals-card h5{
     font-size: 1.5rem;
@@ -329,17 +334,12 @@ nav>ul li span{
 .deals-card p{
     max-width: 452px;
     line-height: 26px;
-    color: rgba(90, 90, 93, 1);
+    color: #5A5A5D;
 }
 .deals-card strong{
     font-size: 1.25rem;
     font-weight: 800;
     color: #FF5400;
-}
-.deals-card button{
-    width: fit-content;
-    font-size: 1.25rem;
-    font-weight: 800;
 }
 .deals-card div{
     align-items: center;
@@ -348,4 +348,50 @@ nav>ul li span{
 }
 #icon i{
     color: #FF5400;
+}
+
+/* simple perfect place related styles */
+.perfect-place{
+    /* background-color: aquamarine; */
+}
+
+.perfect-place .place-container{
+    /* align-items: center; */
+    gap: 30px;
+    justify-content: space-between;
+}
+.place-container div:nth-child(1){
+    flex-direction: column;
+    /* padding: 20px; */
+    gap: 25px;
+}
+.place-container div:nth-child(1) p{
+    line-height: 26px;
+}
+.place-container div:nth-child(1) ul{
+    padding-left: 30px;
+}
+.place-container div:nth-child(1) ul li{
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 26px;
+}
+
+.place-container div:nth-child(2){
+    position: relative;
+}
+.place-container img{
+    max-width: 590px;
+}
+.place-container strong{
+    position: absolute;
+    left: 50%;
+    top: 35%;
+    translate: -50% 50%;
+
+    color: #ffffff;
+    max-width: 274px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
 }
