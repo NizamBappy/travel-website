@@ -395,3 +395,68 @@ nav>ul li span{
     font-weight: 700;
     text-align: center;
 }
+
+/* newsletter related styles */
+
+.news-letter>div{
+    justify-content: space-between;
+    gap: 24px;
+}
+.form-container{
+    max-width: 474px;
+    max-height: 422px;
+    border: 1px solid #FF5400;
+    border-radius: 16px;
+    padding: 40px;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.form-container h3{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+.form-container p{
+    line-height: 26px;
+}
+.form-container div{
+    max-width: 393px;
+    height: 1px;
+    background-color: rgba(19, 19, 24, 0.1);
+    margin: 10px 0;
+}
+.form-container form input[type]{
+    width: 393px;
+    padding: 16px;
+    margin-bottom: 16px;
+    outline: none;
+    border-radius: 6px;
+    border: none;
+    background-color: rgba(19, 19, 24, 0.05);
+}
+.form-container .btn{
+    width: 100%;
+    font-size: 1.25rem;
+}
+
+.image-container{
+    position: relative;
+    max-width: 672px;
+}
+
+#token{
+    position:absolute;
+    top: 260px;
+    left: 354px;
+    rotate: -20deg;
+    max-width: 340px;
+    padding: 20px;
+}
+#token strong{
+    font-size: 1.5rem;
+    font-weight: 200;
+}
+#token p{
+    font-size: 2rem;
+    font-weight: 800;
+}
