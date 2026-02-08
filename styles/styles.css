@@ -26,7 +26,7 @@ main>*{
     color: #424247;
 }
 .secondary-color{
-    color: rgba(19, 19, 24, 0.5);
+     color: rgba(19, 19, 24, 0.5); 
 }
 .text-color{
     color: #ffffff;
@@ -122,6 +122,7 @@ nav>ul li span{
     align-items: center;
     justify-content: center;
     text-align: center;
+    border-radius: 16px;
 }
 .banner-section>div{
     flex-direction: column;
@@ -399,7 +400,6 @@ nav>ul li span{
 /* newsletter related styles */
 
 .news-letter>div{
-    justify-content: space-between;
     gap: 24px;
 }
 .form-container{
@@ -441,9 +441,11 @@ nav>ul li span{
 
 .image-container{
     position: relative;
-    max-width: 672px;
 }
-
+.image-container img{
+    width: 700px;
+    height: 422px;
+}
 #token{
     position:absolute;
     top: 260px;
@@ -460,3 +462,44 @@ nav>ul li span{
     font-size: 2rem;
     font-weight: 800;
 }
+
+/* Footer section related styles */
+.footer-section{
+    background-color:rgba(19, 19, 24, 0.05);
+    padding: 110px 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.logo-continer{
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-continer h2{
+    font-size: 2rem;
+    font-weight: 800;
+    color: #131318;
+}
+.logo-continer span{
+    color: #FF5400;
+}
+.footer-text{
+    color: rgba(90, 90, 93, 1);
+    max-width: 769px;
+    text-align: center;
+    line-height: 26px;
+}
+.icon-continer{
+    gap: 32px;
+    /* width: 50px; */
+    /* background-color: #FF5400; */
+}
+
+.footer-hr{
+    width: 872px;
+    height: 1px;
+    margin:30px 0;
+    background-color: rgba(19, 19, 24, 0.1);
+}
+
